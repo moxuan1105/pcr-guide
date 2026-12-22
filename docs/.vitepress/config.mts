@@ -1,6 +1,9 @@
 import { defineConfig } from 'vitepress'
 
+const base = process.env.SITE_BASE || '/'
+
 export default defineConfig({
+  base,
   title: '公主连结攻略站',
   description: '公主连结 Re:Dive 中文攻略站 - 角色图鉴、培养推荐、活动日历、我的 Box 与竞技场阵容',
   lang: 'zh-CN',
