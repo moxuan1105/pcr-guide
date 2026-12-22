@@ -17,6 +17,14 @@ npm run build
 
 输出位于 `docs/.vitepress/dist/`。
 
+## 部署到 GitHub Pages
+
+仓库已内置 `.github/workflows/deploy.yml`，推送到 `master` 会自动构建并部署。站点地址为 `https://moxuan1105.github.io/pcr-guide/`。
+
+首次使用需在 GitHub 仓库 **Settings → Pages → Build and deployment** 中，把 Source 设为 **GitHub Actions**。之后合并或推送代码会触发同一流程。
+
+工作流用环境变量 `SITE_BASE=/pcr-guide/` 构建，保证头像、静态资源和页面跳转都带仓库路径前缀；同时生成目录式 `index.html` 以适配 `cleanUrls`。本地 `npm run dev` 不需要设置该变量。
+
 ## 数据来源
 
 | 板块 | 地区 | 来源 | 说明 |
