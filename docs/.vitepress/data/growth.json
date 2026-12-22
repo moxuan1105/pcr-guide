@@ -1,0 +1,3572 @@
+[
+  {
+    "id": 0,
+    "name": "雪",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 1,
+    "name": "日和莉",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 2,
+    "name": "杏奈",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 3,
+    "name": "优衣",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 4,
+    "name": "怜",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 5,
+    "name": "宫子",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 6,
+    "name": "忍",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 7,
+    "name": "香织",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 8,
+    "name": "真步",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 9,
+    "name": "真琴",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 10,
+    "name": "璃乃",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 11,
+    "name": "静流",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 12,
+    "name": "伊绪",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 13,
+    "name": "铃奈",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 14,
+    "name": "美咲",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 15,
+    "name": "美美",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 16,
+    "name": "胡桃",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 17,
+    "name": "绫音",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 18,
+    "name": "咲恋",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 19,
+    "name": "铃莓",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 20,
+    "name": "栞",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 21,
+    "name": "莉玛",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 22,
+    "name": "真阳",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 23,
+    "name": "碧",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 24,
+    "name": "初音",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 25,
+    "name": "千歌",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 26,
+    "name": "望",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 27,
+    "name": "深月",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 28,
+    "name": "惠理子",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 29,
+    "name": "秋乃",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 30,
+    "name": "美冬",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 31,
+    "name": "由加莉",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 32,
+    "name": "莫妮卡",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 33,
+    "name": "空花",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 34,
+    "name": "妮侬",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 35,
+    "name": "可可萝",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 36,
+    "name": "凯露",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 37,
+    "name": "姬塔",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 38,
+    "name": "茜里",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 39,
+    "name": "未奏希",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 40,
+    "name": "珠希",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 41,
+    "name": "佩可莉姆",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 42,
+    "name": "依里",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 43,
+    "name": "纯",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 44,
+    "name": "铃",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 45,
+    "name": "亚里莎",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 46,
+    "name": "镜华",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 47,
+    "name": "美里",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 48,
+    "name": "伊莉亚",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 49,
+    "name": "矛依未",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 50,
+    "name": "似似花",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 51,
+    "name": "凯露（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 52,
+    "name": "克莉丝提娜",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 53,
+    "name": "智",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 54,
+    "name": "流夏",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 55,
+    "name": "嘉夜",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 56,
+    "name": "凯露（新年）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 57,
+    "name": "优衣（新年）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 58,
+    "name": "咲恋（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 59,
+    "name": "安",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 60,
+    "name": "古蕾雅",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 61,
+    "name": "露",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 62,
+    "name": "纺希",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 63,
+    "name": "佩可莉姆（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 64,
+    "name": "珠希（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 65,
+    "name": "铃莓（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 66,
+    "name": "七七香",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 67,
+    "name": "茉莉",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 68,
+    "name": "可可萝（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 69,
+    "name": "可可萝（新年）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 70,
+    "name": "真琴（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 71,
+    "name": "铃奈（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 72,
+    "name": "露娜",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 73,
+    "name": "美美（万圣节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 74,
+    "name": "镜华（万圣节）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 75,
+    "name": "真步（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 76,
+    "name": "宫子（万圣节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 77,
+    "name": "香澄",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 78,
+    "name": "忍（万圣节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 79,
+    "name": "美咲（万圣节）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 80,
+    "name": "千歌（圣诞节）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 81,
+    "name": "绫音（圣诞节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 82,
+    "name": "日和莉（新年）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 83,
+    "name": "静流（情人节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 84,
+    "name": "空花（大江户）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 85,
+    "name": "妮侬（大江户）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 86,
+    "name": "克莉丝提娜（圣诞节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 87,
+    "name": "伊莉亚（圣诞节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 88,
+    "name": "美冬（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 89,
+    "name": "胡桃（圣诞节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 90,
+    "name": "怜（新年）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 91,
+    "name": "惠理子（情人节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 92,
+    "name": "伊绪（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 93,
+    "name": "香织（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 94,
+    "name": "望（圣诞节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 95,
+    "name": "未奏希（万圣节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 96,
+    "name": "铃莓（新年）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 97,
+    "name": "佩可莉姆（公主）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 98,
+    "name": "可可萝（公主）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 99,
+    "name": "优衣（公主）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 100,
+    "name": "祈梨",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 101,
+    "name": "克罗依",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 102,
+    "name": "千爱瑠",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 103,
+    "name": "优妮",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 104,
+    "name": "步美",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 105,
+    "name": "爱蜜莉雅",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 106,
+    "name": "雷姆",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 107,
+    "name": "拉姆",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 108,
+    "name": "流夏（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 109,
+    "name": "七七香（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 110,
+    "name": "杏奈（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 111,
+    "name": "初音（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 112,
+    "name": "香澄（魔法少女）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 113,
+    "name": "栞（魔法少女）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 114,
+    "name": "卯月（偶像大师）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 115,
+    "name": "步美（仙境）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 116,
+    "name": "璃乃（仙境）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 117,
+    "name": "真阳（游骑兵）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 118,
+    "name": "铃（游骑兵）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 119,
+    "name": "凛（偶像大师）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 120,
+    "name": "未央（偶像大师）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 121,
+    "name": "美里（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 122,
+    "name": "碧（插班生）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 123,
+    "name": "纯（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 124,
+    "name": "茜里（天使）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 125,
+    "name": "菈比莉斯塔",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 126,
+    "name": "依里（天使）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 127,
+    "name": "环奈",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 128,
+    "name": "莫妮卡（魔法少女）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 129,
+    "name": "茉莉（万圣节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 130,
+    "name": "怜（万圣节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 131,
+    "name": "纺希（万圣节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 132,
+    "name": "环奈（振袖）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 133,
+    "name": "似似花（新年）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 134,
+    "name": "佩可莉姆（新年）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 135,
+    "name": "日和莉（公主）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 136,
+    "name": "矛依未（新年）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 137,
+    "name": "智（魔法少女）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 138,
+    "name": "咲恋（圣诞节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 139,
+    "name": "秋乃（圣诞节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 140,
+    "name": "由加莉（圣诞节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 141,
+    "name": "雪菲",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 142,
+    "name": "真琴（灰姑娘）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 143,
+    "name": "凯露（公主）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 144,
+    "name": "莉玛（灰姑娘）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 145,
+    "name": "香澄（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 146,
+    "name": "可可萝（礼服）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 147,
+    "name": "优衣（礼服）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 148,
+    "name": "真步（灰姑娘）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 149,
+    "name": "克罗依（圣学祭）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 150,
+    "name": "千爱瑠（圣学祭）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 151,
+    "name": "祈梨（时间旅行）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 152,
+    "name": "嘉夜（时间旅行）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 153,
+    "name": "碧（工作服）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 154,
+    "name": "美冬（工作服）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 155,
+    "name": "静流（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 156,
+    "name": "惠理子（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 157,
+    "name": "怜（公主）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 158,
+    "name": "望（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 159,
+    "name": "纺希（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 160,
+    "name": "珠希（工作服）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 161,
+    "name": "千歌（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 162,
+    "name": "深月（大江户）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 163,
+    "name": "初音、栞",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 164,
+    "name": "雪（大江户）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 165,
+    "name": "克蕾琪塔",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 166,
+    "name": "香织（万圣节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 167,
+    "name": "妮侬（万圣节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 168,
+    "name": "铃奈（万圣节）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 169,
+    "name": "霸瞳皇帝",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 170,
+    "name": "爱梅斯",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 171,
+    "name": "花凛",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 172,
+    "name": "帆稀",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 173,
+    "name": "伊绪（黑暗）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 174,
+    "name": "空花（黑暗）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 175,
+    "name": "璃乃（圣诞节）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 176,
+    "name": "宫子（圣诞节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 177,
+    "name": "真阳（圣诞节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 178,
+    "name": "雪菲（新年）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 179,
+    "name": "伊莉亚（新年）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 180,
+    "name": "流夏（新年）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 181,
+    "name": "未奏希、美美、镜华",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 182,
+    "name": "佩可莉姆（超负荷）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 183,
+    "name": "菈比莉斯塔（超负荷）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 184,
+    "name": "优妮（圣学祭）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 185,
+    "name": "凯露（超负荷）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 186,
+    "name": "兰法",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 187,
+    "name": "胡桃（舞台）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 188,
+    "name": "美咲（舞台）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 189,
+    "name": "步美（怪盗）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 190,
+    "name": "祈梨（怪盗）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 191,
+    "name": "秋乃、咲恋",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 192,
+    "name": "忍（海盗）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 193,
+    "name": "杏奈（海盗）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 194,
+    "name": "碧（露营）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 195,
+    "name": "由加莉（露营）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 196,
+    "name": "斑比",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 197,
+    "name": "日和莉（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 198,
+    "name": "怜（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 199,
+    "name": "优衣（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 200,
+    "name": "未奏希（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 201,
+    "name": "美美（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 202,
+    "name": "镜华（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 203,
+    "name": "真步（探索者）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 204,
+    "name": "绫音（探索者）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 205,
+    "name": "涅亚",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 206,
+    "name": "铃（万圣节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 207,
+    "name": "智（万圣节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 208,
+    "name": "七七香（万圣节）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 209,
+    "name": "克莉丝提娜（狂野）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 210,
+    "name": "茉莉（狂野）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 211,
+    "name": "茜里（圣诞节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 212,
+    "name": "依里（圣诞节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 213,
+    "name": "纯（圣诞节）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 214,
+    "name": "安、古蕾雅",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 215,
+    "name": "美里（新年）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 216,
+    "name": "深月（新年）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 217,
+    "name": "帆稀（新年）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 218,
+    "name": "望（解放者）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 219,
+    "name": "嘉夜（解放者）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 220,
+    "name": "矛依未（解放者）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 221,
+    "name": "美空",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 222,
+    "name": "珠希（咖啡厅）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 223,
+    "name": "莫妮卡（咖啡厅）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 224,
+    "name": "静流（黑暗）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 225,
+    "name": "可可萝（游骑兵）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 226,
+    "name": "栞（游骑兵）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 227,
+    "name": "莉莉（堕天使）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 228,
+    "name": "姬塔（术士）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 229,
+    "name": "花凛（炼金术师）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 230,
+    "name": "毗伽菈",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 231,
+    "name": "伊莉亚（礼服）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 232,
+    "name": "克萝茜",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 233,
+    "name": "雪（礼服）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 234,
+    "name": "似似花（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 235,
+    "name": "秋乃（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 236,
+    "name": "由加莉（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 237,
+    "name": "兰法（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 238,
+    "name": "空花（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 239,
+    "name": "忍（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 240,
+    "name": "凯露（插班生）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 241,
+    "name": "铃奈（插班生）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 242,
+    "name": "莱拉耶尔",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 243,
+    "name": "咲恋（沙漠）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 244,
+    "name": "可璃亚（堕天使）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 245,
+    "name": "流夏（沙漠）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 246,
+    "name": "普雷西娅（堕天使）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 247,
+    "name": "佩可莉姆（圣诞节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 248,
+    "name": "克蕾琪塔（圣诞节）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 249,
+    "name": "祈梨（新年）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 250,
+    "name": "静流、璃乃",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 251,
+    "name": "初音（新年）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 252,
+    "name": "香澄（新年）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 253,
+    "name": "怜（星幽）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 254,
+    "name": "优衣（星幽）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 255,
+    "name": "日和莉（星幽）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 256,
+    "name": "厄里斯",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 257,
+    "name": "优妮（冬日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 258,
+    "name": "克罗依（冬日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 259,
+    "name": "真琴（教官）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 260,
+    "name": "惠理子（教官）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 261,
+    "name": "铃莓（春日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 262,
+    "name": "镜华（春日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 263,
+    "name": "银莲",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 264,
+    "name": "真步（梦想乐园）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 265,
+    "name": "库露露",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 266,
+    "name": "涅亚（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 267,
+    "name": "涅妃＝涅菈",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 268,
+    "name": "美空（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 269,
+    "name": "莉莉（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 270,
+    "name": "爱梅斯（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 271,
+    "name": "涅比亚",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 272,
+    "name": "帆稀（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 273,
+    "name": "雪菲（公主）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 274,
+    "name": "望（炼金术师）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 275,
+    "name": "琳德",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 276,
+    "name": "维尔姆",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 277,
+    "name": "大和",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 278,
+    "name": "吹雪",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 279,
+    "name": "若菜",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 280,
+    "name": "格蕾斯",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 281,
+    "name": "千爱瑠（冬日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 282,
+    "name": "莱拉耶尔（圣诞节）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 283,
+    "name": "伊绪（圣诞节）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 284,
+    "name": "苑",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 285,
+    "name": "露易丝玛丽",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 286,
+    "name": "纺希（吉奥·矶汉拿）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 287,
+    "name": "爱蜜莉雅（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 288,
+    "name": "雷姆（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 289,
+    "name": "艾姬多娜（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 290,
+    "name": "莫妮卡（新年）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 291,
+    "name": "咲恋（新年）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 292,
+    "name": "美杜莎",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 293,
+    "name": "彩羽",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 294,
+    "name": "薇奥莉特",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 295,
+    "name": "菲欧",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 296,
+    "name": "优衣（圣诞节）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 297,
+    "name": "似似花（阿尔法）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 298,
+    "name": "佩可莉姆（阿斯特莱亚）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 299,
+    "name": "克莉丝提娜（阿尔法）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 300,
+    "name": "克萝茜（水战）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 301,
+    "name": "克萝茜（风灵）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 302,
+    "name": "克蕾琪塔（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 303,
+    "name": "兰法（礼服）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 304,
+    "name": "凤凰",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 305,
+    "name": "凯露（霸瞳天星）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 306,
+    "name": "千歌（礼服）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "中",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 307,
+    "name": "卡侬",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 308,
+    "name": "厄里斯（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 309,
+    "name": "可可萝（向导幼君）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 310,
+    "name": "可璃亚（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 311,
+    "name": "可璃亚（女武神）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 312,
+    "name": "吹雪（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 313,
+    "name": "咲恋（枪手）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 314,
+    "name": "妮侬（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 315,
+    "name": "娜娜",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 316,
+    "name": "志那都",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 317,
+    "name": "斑比（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 318,
+    "name": "日和莉（萨拉萨利亚）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 319,
+    "name": "旺紫丁",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 320,
+    "name": "普雷西娅（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 321,
+    "name": "普雷西娅（女武神）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 322,
+    "name": "杏目",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 323,
+    "name": "栞（冬日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 324,
+    "name": "格蕾斯（兔女郎）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 325,
+    "name": "樱",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 326,
+    "name": "沙月",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 327,
+    "name": "涅妃＝涅菈（鬼面佛心）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 328,
+    "name": "爱梅斯（枪手）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 329,
+    "name": "璃乃（新年）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 330,
+    "name": "璐璐伊",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 331,
+    "name": "真步（少女与战车）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 332,
+    "name": "碧（驾驶员）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 333,
+    "name": "维尔姆（真龙）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 334,
+    "name": "缇雅",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 335,
+    "name": "美穗（少女与战车）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 336,
+    "name": "美空（圣诞节）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 337,
+    "name": "艾丽卡（少女与战车）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 338,
+    "name": "艾伊拉",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 339,
+    "name": "若菜（冬日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 340,
+    "name": "莉莉（女武神）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 341,
+    "name": "莱拉耶尔（完美）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 342,
+    "name": "菈比莉斯塔（阿尔法）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 343,
+    "name": "薇奥莉特（伊邪那美）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 344,
+    "name": "谋勇兼备",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 345,
+    "name": "银莲（夏日）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 346,
+    "name": "镜华（歌德）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 347,
+    "name": "阿拉克涅",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 348,
+    "name": "阿格莱雅",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 349,
+    "name": "雪乃",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 350,
+    "name": "雪菲（夏日）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 351,
+    "name": "雪菲（真龙）",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 352,
+    "name": "露易丝玛丽（夏日）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 353,
+    "name": "静流（新年）",
+    "position": "前卫",
+    "rank": "9 → 10",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "前排承伤优先，专武和技能等级收益明显",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 354,
+    "name": "香澄（修女）",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 355,
+    "name": "黄金船",
+    "position": "中卫",
+    "rank": "9",
+    "skill": "1 → 2",
+    "priority": "高",
+    "note": "主力输出位，优先升专武和主输出技能",
+    "weapon": "专武优先"
+  },
+  {
+    "id": 356,
+    "name": "黎萨",
+    "position": "后卫",
+    "rank": "8 → 9",
+    "skill": "1",
+    "priority": "高",
+    "note": "辅助/法系位，优先保证生存与关键 buff",
+    "weapon": "专武优先"
+  }
+]
