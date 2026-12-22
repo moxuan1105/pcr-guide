@@ -21,9 +21,28 @@ npm run build
 
 仓库已内置 `.github/workflows/deploy.yml`，推送到 `master` 会自动构建并部署。站点地址为 `https://moxuan1105.github.io/pcr-guide/`。
 
-首次使用需在 GitHub 仓库 **Settings → Pages → Build and deployment** 中，把 Source 设为 **GitHub Actions**。之后合并或推送代码会触发同一流程。
-
 工作流用环境变量 `SITE_BASE=/pcr-guide/` 构建，保证头像、静态资源和页面跳转都带仓库路径前缀；同时生成目录式 `index.html` 以适配 `cleanUrls`。本地 `npm run dev` 不需要设置该变量。
+
+### 首次部署前必须手动启用 Pages（只需一次）
+
+Push 代码前，先在 GitHub 仓库 **Settings → Pages → Build and deployment** 中，把 **Source** 从默认的 `Deploy from a branch` 改为 **GitHub Actions** 并保存。这一步会真正创建 Pages 站点。之后所有推送和合并都会自动触发部署，无需再做。
+
+**为什么必须手动**：GitHub 故意不允许 CI 的 `GITHUB_TOKEN` 自行创建 Pages 站点，以防止自动化滥用。这是所有使用 `actions/deploy-pages` 的项目首次部署都要做的一步，不是本站的 bug。工作流里的 `configure-pages` 只能检查站点是否已存在，没有权限新建它。
+
+如果跳过这一步直接跑 Actions，会在 `Run actions/configure-pages@v5` 阶段失败，典型报错有两种：
+
+```
+# Source 还没设为 GitHub Actions 时
+Error: Get Pages site failed. ... Not Found
+
+# 试图用 enablement: true 让工作流自动创建时（同样行不通）
+Warning: Get Pages site failed. ... Not Found
+Error: Create Pages site failed. ... Resource not accessible by integration
+```
+
+两种报错的根因相同：Pages 站点尚不存在，且工作流无权创建。解决办法都是上面那一步手动设置。设置后回到 Actions 页，对失败的运行点 **Re-run all jobs** 即可。
+
+`configure-pages` 不要加 `enablement: true`，它对 public 仓库也会因 token 权限不足而失败，保持默认即可。
 
 ## 数据来源
 
