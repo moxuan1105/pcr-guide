@@ -29,6 +29,24 @@ function toSimplified(text) {
   return out
 }
 
+const JA_EVENT_TERMS = [
+  ['ストーリーイベント', '剧情活动'],
+  ['復刻', '复刻'],
+  ['新キャラ', '新角色'],
+  ['ピックアップ', 'Pick Up'],
+  ['ガチャ', '扭蛋'],
+  ['イベント', '活动'],
+  ['キャンペーン', '活动'],
+  ['アップデート', '更新'],
+  ['メンテナンス', '维护'],
+]
+
+function translateEventName(name) {
+  let out = name
+  for (const [from, to] of JA_EVENT_TERMS) out = out.split(from).join(to)
+  return out
+}
+
 async function exists(file) { try { await access(file); return true } catch { return false } }
 
 async function fetchText(url, timeout = 25000) {
@@ -124,7 +142,19 @@ async function main() {
 
   const legacy = JSON.parse(await readFile(path.join(rawDir, 'characters.json'), 'utf8'))
   const details = {}
-  for (const [name, detail] of Object.entries(legacy)) details[name] = detail
+  for (const [name, detail] of Object.entries(legacy)) {
+    details[name] = {
+      connectSkill: detail.connect_skill ?? null,
+      skills: detail.skills ?? [],
+      exSkill: detail.ex_skill ?? null,
+      exPlusSkill: detail.ex_plus_skill ?? null,
+      equipment: detail.equipment ?? {},
+      cv: detail.cv ?? '',
+      nickname: detail.nickname ?? '',
+      age: detail.age ?? '',
+      birthday: detail.birthday ?? '',
+    }
+  }
   function matchLegacy(name) {
     if (details[name]) return details[name]
     const hit = Object.keys(details).find((full) => full.includes(name) || name.includes(full))
@@ -144,18 +174,30 @@ async function main() {
   let eventsError = ''
   const eventsFile = path.join(rawDir, 'events.json')
   try {
-    const remote = await fetchJson('https://pcredivewiki.tw/static/data/event.json')
-    if (Array.isArray(remote)) {
-      events = remote.map((e, i) => ({
-        id: i,
-        name: toSimplified(e.campaign_name || ''),
-        type: String(e.type || ''),
-        start: String(e.start_time || '').replace(/\//g, '-'),
-        end: String(e.end_time || '').replace(/\//g, '-'),
-        predicted: String(e.isPredict || '0') === '1',
-      }))
-      eventsSource = '蘭德索爾圖書館'
+    const html = await fetchText('https://gamewith.jp/pricone-re/article/show/93857', 30000)
+    const blocks = [...html.matchAll(/data-calendar='([^']+)'/g)].map((m) => m[1])
+    const toJst = (ts) => new Date(ts * 1000 + 9 * 3600 * 1000).toISOString().slice(0, 16).replace('T', ' ')
+    for (const raw of blocks) {
+      try {
+        const e = JSON.parse(raw)
+        if (!e.start_time || !e.end_time) continue
+        events.push({
+          id: e.id || String(events.length),
+          name: translateEventName(e.event_name || ''),
+          nameJa: e.event_name || '',
+          type: 'story',
+          start: toJst(e.start_time),
+          end: toJst(e.end_time),
+          url: e.article_url || '',
+          region: '日服',
+        })
+      } catch (err) { /* skip malformed block */ }
+    }
+    if (events.length) {
+      eventsSource = 'GameWith（日服）'
       await writeFile(eventsFile, JSON.stringify(events, null, 2), 'utf8')
+    } else {
+      throw new Error('GameWith 解析到 0 条活动')
     }
   } catch (err) {
     eventsError = err.message
@@ -178,7 +220,7 @@ async function main() {
       reference: 'https://pcr.satroki.tech/about',
     },
     eventsError,
-    note: `国服角色来源：${charSource}；日台服活动来源：${eventsSource}。培养推荐为编辑口径示例，请以官方公告为准。`,
+    note: `国服角色来源：${charSource}；日服活动来源：${eventsSource}。培养推荐为编辑口径示例，请以官方公告为准。`,
   }
 
   const teams = JSON.parse(await readFile(path.join(rawDir, 'teams.json'), 'utf8'))

@@ -22,7 +22,7 @@ const links = [
   { to: '/mybox', title: '我的 Box', desc: '勾选角色，按 Box 适配 JJC 阵容推荐', icon: '▣', tone: 'pink' },
   { to: '/stuck', title: '卡关解法', desc: '按卡关场景和 Box 自动配出针对性阵容', icon: '✚', tone: 'pink' },
   { to: '/growth', title: '培养推荐', desc: 'Rank、技能与专武的通用培养口径', icon: '◆', tone: 'violet' },
-  { to: '/calendar', title: '活动日历', desc: '日台服活动排期，进行中与即将开始', icon: '▦', tone: 'blue' },
+  { to: '/calendar', title: '活动日历', desc: '日服活动排期，进行中与即将开始', icon: '▦', tone: 'blue' },
 ]
 </script>
 
@@ -34,7 +34,7 @@ const links = [
         <p class="hero__eyebrow">PRINCESS CONNECT! RE:DIVE</p>
         <h1 class="hero__title">兰德索尔攻略站</h1>
         <p class="hero__desc">
-          角色图鉴来自国服官方 Wiki，活动排期来自蘭德索爾圖書館（日台服），参考 satroki 公主连结 Box 的资料体系整理。
+          角色图鉴来自国服官方 Wiki，活动排期来自 GameWith（日服），参考 satroki 公主连结 Box 的资料体系整理。
         </p>
         <div class="hero__stats">
           <span><strong>{{ meta.characterCount }}</strong> 名角色</span>
@@ -63,7 +63,7 @@ const links = [
       <section class="section">
         <div class="section__head">
           <h2>近期活动</h2>
-          <p>日台服来源：{{ meta.sources.eventsTwJp }}</p>
+          <p>日服来源：{{ meta.sources.eventsTwJp }}</p>
         </div>
         <div v-if="upcoming.length" class="event-list">
           <a v-for="event in upcoming" :key="event.id" :href="withBase('/calendar')" class="event-row">

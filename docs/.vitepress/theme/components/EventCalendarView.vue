@@ -22,13 +22,17 @@ const typeLabel: Record<string, string> = {
   '2': '更新 / 通知',
   '3': '剧情活动 / 战队竞赛',
   '7': '掉落加成',
+  'story': '剧情活动',
 }
+
+const regionNote = (e: (typeof events)[number]) => e.region || '日服'
+const jaName = (e: (typeof events)[number]) => (e.nameJa && e.nameJa !== e.name ? e.nameJa : '')
 </script>
 
 <template>
   <div class="calendar">
     <div class="notice">
-      <strong>数据来源：</strong>{{ meta.sources.eventsTwJp }}（日台服）。活动时间为源站时区，请以游戏内公告为准。
+      <strong>数据来源：</strong>{{ meta.sources.eventsTwJp }}。活动时间为日服时间（UTC+9），请以游戏内公告为准。
       <template v-if="meta.eventsError"> 本次远程拉取失败，已使用本地基线数据。</template>
     </div>
 
@@ -41,8 +45,12 @@ const typeLabel: Record<string, string> = {
       <div v-if="group.items.length" class="list">
         <article v-for="event in group.items" :key="event.id" class="item" :class="`item--${group.key}`">
           <div class="item__main">
-            <span class="item__type">{{ typeLabel[event.type] || '其他' }}</span>
-            <h3>{{ event.name }}</h3>
+            <span class="item__type">{{ typeLabel[event.type] || '其他' }} · {{ regionNote(event) }}</span>
+            <h3>
+              <a v-if="event.url" :href="event.url" target="_blank" rel="noreferrer">{{ event.name }}</a>
+              <template v-else>{{ event.name }}</template>
+            </h3>
+            <small v-if="jaName(event)" class="item__ja">{{ jaName(event) }}</small>
           </div>
           <div class="item__time">
             <span>{{ event.start }}</span>
@@ -82,6 +90,9 @@ const typeLabel: Record<string, string> = {
 .item__main { display: flex; flex-direction: column; gap: 6px; }
 .item__type { font-size: 11px; color: var(--pcr-accent); }
 .item__main h3 { margin: 0; font-size: 14px; font-weight: 600; }
+.item__main h3 a { color: inherit; text-decoration: none; }
+.item__main h3 a:hover { text-decoration: underline; }
+.item__ja { font-size: 11px; color: var(--vp-c-text-3); }
 .item__time { display: flex; gap: 8px; align-items: center; font-size: 12px; color: var(--vp-c-text-3); }
 .item__arrow { opacity: .6; }
 .empty { font-size: 13px; color: var(--vp-c-text-2); }
